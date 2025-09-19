@@ -1,0 +1,10 @@
+.accordion-button {
+  justify-content: center;
+  text-align: center;
+  display:block;
+  font-weight: bold;
+}
+
+.navbar {
+	background-color: SteelBlue
+}
